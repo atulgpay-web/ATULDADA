@@ -1,0 +1,5 @@
+{
+  "name": "Stock Audit Tracker",
+  "description": "A comprehensive dashboard to manage and track stock audits across multiple locations. Add, edit, delete, and search for audit records with ease, and view key statistics at a glance.",
+  "requestFramePermissions": []
+}
